@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
 <title>Alejandra &middot; Mis XV A&ntilde;os &middot; 1 Junio 2027</title>
-<meta name="description" content="Invitaci&oacute;n digital a los XV A&ntilde;os de Alejandra P&eacute;rez Trevi&ntilde;o &middot; 1 de Junio de 2027 &middot; Donna, Texas &middot; Cr&oacute;nica de Sociedad">
+<meta name="description" content="Invitaci&oacute;n digital a los XV A&ntilde;os de Alejandra P&eacute;rez Trevi&ntilde;o &middot; 1 de Junio de 2027 &middot; Donna, Texas">
 <meta property="og:type" content="website">
 <meta property="og:title" content="XV A&ntilde;os de Alejandra &middot; 1 Junio 2027">
-<meta property="og:description" content="Queridos y gentiles lectores&hellip; El honor de su presencia se solicita &middot; Donna, Texas &middot; 1 de Junio de 2027">
+<meta property="og:description" content="Con mucha ilusi&oacute;n te invito a celebrar mis XV a&ntilde;os &middot; Donna, Texas &middot; 1 de Junio de 2027">
 <meta property="og:url" content="https://xv-alejandra-perez.vercel.app">
 <meta property="og:image" content="https://xv-alejandra-perez.vercel.app/og-image.jpg?v=2">
 <meta property="og:image:width" content="1200">
@@ -117,7 +117,7 @@ body{
 }
 .hero-bg{
   position:absolute;inset:0;
-  background:url('foto-hero.jpg') center 22%/cover no-repeat;
+  background:url('hero-flores.jpg') center center/cover no-repeat;
   filter:saturate(1.02) brightness(1.02);
 }
 .hero-veil{
@@ -885,6 +885,16 @@ body:not(.al-open) .vinyl-btn{opacity:0;pointer-events:none}
 .al-horizon::after{content:"";position:absolute;left:35%;right:35%;top:-3px;height:7px;background:radial-gradient(closest-side,#fff6e2,transparent);filter:blur(3px)}
 .al-dust{position:absolute;left:0;top:1px;width:100%;height:95px;
   -webkit-mask-image:radial-gradient(62% 90% at 50% 0%,#000 25%,transparent 100%);mask-image:radial-gradient(62% 90% at 50% 0%,#000 25%,transparent 100%)}
+
+/* === sin Bridgerton: hero floral + placeholders de fotos === */
+.wrap{background-image:none !important}
+.ph-foto{width:100%;aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(150deg,#fffaf8 0%,#f6e3e5 55%,#efd9b8 100%);border:1.5px dashed rgba(183,110,121,.55)}
+.ph-foto span{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:30px;letter-spacing:2px;color:#9c5560}
+.ph-oval{position:relative;width:210px;height:260px;aspect-ratio:auto;border-radius:50% 50% 48% 48% / 56% 56% 44% 44%;border:4px solid rgba(212,175,55,.55)}
+.ph-moment .ph-foto{aspect-ratio:4/3;border-left:none;border-right:none}
+.ph-moment::after{display:none}
+.cr-sign-serif{font-family:'Cormorant Garamond',serif !important;font-weight:600;font-size:34px !important;letter-spacing:1px}
 </style>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 </head>
@@ -994,19 +1004,12 @@ body:not(.al-open) .vinyl-btn{opacity:0;pointer-events:none}
   <section style="padding:0;" id="sintro">
     <div class="sec-bg-botanica" style="background-image:url('botanica2.jpg');opacity:.10"></div>
     <div class="intro-wrap rv">
-      <!-- LOGO BRIDGERTON (oficial, recoloreado a dorado) -->
-      <img class="bee-logo" src="bridgerton-logo.svg" alt="Bridgerton" style="width:240px;max-width:74%;height:auto;display:block;margin:2px auto 20px;filter:drop-shadow(0 3px 8px rgba(122,91,31,.30));">
-      <div class="cr-mast rv" aria-hidden="true">
-        <span class="cr-mast-rule"></span>
-        <span class="cr-mast-txt">Edici&oacute;n especial &middot; Temporada 2027</span>
-        <span class="cr-mast-rule"></span>
-      </div>
-      <div class="intro-whistle rv" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#7a5b1f;margin-bottom:16px;">Cr&oacute;nica de Sociedad</div>
+      <div class="intro-whistle rv" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#7a5b1f;margin-bottom:16px;">Bienvenidos</div>
       <div class="cr-letter" id="crLetter">
-        <p class="intro-text cr-text" id="crText"><span class="intro-drop cr-drop" id="crDrop">Q</span>ueridos y gentiles lectores&hellip; Esta autora se complace en anunciar el acontecimiento m&aacute;s esperado de la temporada: la se&ntilde;orita *Alejandra* *P&eacute;rez* *Trevi&ntilde;o* har&aacute; su gran presentaci&oacute;n en sociedad al celebrar sus *quince* *a&ntilde;os.* Con el coraz&oacute;n lleno de ilusi&oacute;n, el honor de su presencia se solicita para acompa&ntilde;arla en esta velada de *gala,* digna de la m&aacute;s brillante de las temporadas. Que ninguna dama ni caballero de bien ose faltar.</p>
+        <p class="intro-text cr-text" id="crText"><span class="intro-drop cr-drop" id="crDrop">C</span>on la bendici&oacute;n de Dios y el amor de mis padres, llega uno de los d&iacute;as m&aacute;s especiales de mi vida: mis *quince* *a&ntilde;os.* Quiero vivirlo rodeada de las personas que quiero, por eso me har&iacute;a muy feliz que me acompa&ntilde;es a celebrar este sue&ntilde;o hecho realidad. &iexcl;Te espero para compartir juntos una noche *inolvidable!*</p>
         <div class="cr-sign" id="crSign">
-          <span class="cr-sign-pre">Su m&aacute;s fiel cronista,</span>
-          <span class="cr-sign-name"><span class="cr-sign-ink">Lady Whistledown</span><i class="cr-nib" aria-hidden="true"></i></span>
+          <span class="cr-sign-pre">Con cari&ntilde;o,</span>
+          <span class="cr-sign-name"><span class="cr-sign-ink cr-sign-serif">Alejandra</span><i class="cr-nib" aria-hidden="true"></i></span>
         </div>
       </div>
     </div>
@@ -1044,7 +1047,7 @@ body:not(.al-open) .vinyl-btn{opacity:0;pointer-events:none}
         <circle cx="10" cy="16" r="1.8" fill="#e9c9cc" opacity=".7"/>
         <circle cx="22" cy="6" r="2" fill="#b76e79" opacity=".5"/>
       </svg>
-      <img class="portrait-img" src="foto-retrato.jpg" alt="Alejandra P&eacute;rez Trevi&ntilde;o" loading="lazy">
+      <div class="ph-foto ph-oval" role="img" aria-label="Foto 1 pendiente"><span>Foto 1</span></div>
     </div>
     <div class="portrait-name rv">Alejandra</div>
     <div class="portrait-tag rv">XV A&ntilde;os &middot; 2027</div>
@@ -1068,8 +1071,8 @@ body:not(.al-open) .vinyl-btn{opacity:0;pointer-events:none}
   </style>
 
   <!-- FOTO full-bleed 1 — bebé -->
-  <div class="photo-moment rv" hidden data-pendiente="foto de la clienta">
-    <img src="foto-bebe.jpg" alt="Alejandra de beb&eacute;" loading="lazy">
+  <div class="photo-moment rv ph-moment">
+    <div class="ph-foto" role="img" aria-label="Foto 2 pendiente"><span>Foto 2</span></div>
     <div class="pm-cap">El comienzo de todo</div>
   </div>
 
@@ -1127,8 +1130,8 @@ body:not(.al-open) .vinyl-btn{opacity:0;pointer-events:none}
   </div>
 
   <!-- FOTO full-bleed 2 — niña -->
-  <div class="photo-moment rv" hidden data-pendiente="foto de la clienta">
-    <img src="foto-nina.jpg" alt="Alejandra de ni&ntilde;a" loading="lazy">
+  <div class="photo-moment rv ph-moment">
+    <div class="ph-foto" role="img" aria-label="Foto 3 pendiente"><span>Foto 3</span></div>
     <div class="pm-cap">Mis primeros a&ntilde;os</div>
   </div>
 
@@ -1237,28 +1240,28 @@ body:not(.al-open) .vinyl-btn{opacity:0;pointer-events:none}
   </div>
 
   <!-- FOTO full-bleed 3 — ballet -->
-  <div class="photo-moment rv" hidden data-pendiente="foto de la clienta">
-    <img src="foto-ballet.jpg" alt="Alejandra" loading="lazy">
+  <div class="photo-moment rv ph-moment">
+    <div class="ph-foto" role="img" aria-label="Foto 4 pendiente"><span>Foto 4</span></div>
     <div class="pm-cap">So&ntilde;ando en grande</div>
   </div>
 
-  <!-- DRESS CODE — ilustraciones regencia Bridgerton, sin cards -->
+  <!-- DRESS CODE — dibujos formales -->
   <section class="dc-section rv" id="sdc">
     <div class="eyebrow eyebrow-gold rv">Dress Code</div>
     <h2 class="dc-title rv">Formal</h2>
-    <div class="dc-subtitle rv">Gala de Sociedad</div>
+    <div class="dc-subtitle rv">Elegante</div>
 
     <div class="dc-figures rv">
-      <!-- CABALLERO — lámina de moda Regencia (Costume Parisien, 1799, dominio público), fondo removido -->
+      <!-- CABALLERO -->
       <div class="dc-fig">
-        <img src="caballero.png?v=2" alt="Caballero estilo Regencia Bridgerton" loading="lazy">
+        <img src="dc-caballero.png?v=3" alt="Caballero con traje formal" loading="lazy">
         <span class="dc-fig-label">Caballeros</span>
         <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:16px;color:var(--dark);opacity:1;text-align:center;line-height:1.45;">Traje formal<br>Sin tenis</span>
       </div>
 
-      <!-- DAMA — lámina de moda Regencia (Costume Français, 1799, dominio público), fondo removido -->
+      <!-- DAMA -->
       <div class="dc-fig">
-        <img src="dama.png?v=2" alt="Dama estilo Regencia Bridgerton" loading="lazy">
+        <img src="dc-dama.png?v=3" alt="Dama con vestido largo" loading="lazy">
         <span class="dc-fig-label">Damas</span>
         <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:16px;color:var(--dark);opacity:1;text-align:center;line-height:1.45;">Vestido largo<br>Sin tenis</span>
       </div>
@@ -1340,8 +1343,8 @@ body:not(.al-open) .vinyl-btn{opacity:0;pointer-events:none}
   </div>
 
   <!-- FOTO full-bleed 4 — adolescente -->
-  <div class="photo-moment rv" hidden data-pendiente="foto de la clienta">
-    <img src="foto-teen.jpg" alt="Alejandra" loading="lazy">
+  <div class="photo-moment rv ph-moment">
+    <div class="ph-foto" role="img" aria-label="Foto 5 pendiente"><span>Foto 5</span></div>
     <div class="pm-cap">Camino a mis quince</div>
   </div>
 
@@ -1540,7 +1543,7 @@ body:not(.al-open) .vinyl-btn{opacity:0;pointer-events:none}
       <div style="font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:13px;letter-spacing:4px;text-transform:uppercase;color:#7a5b1f;margin-bottom:6px;">Evento solo para adultos</div>
       <h2 style="font-family:'Great Vibes',cursive;font-size:44px;color:var(--dark);line-height:1.05;margin-bottom:14px;">No Ni&ntilde;os</h2>
       <p style="font-family:'Cormorant Garamond',serif;font-size:16px;font-weight:600;color:var(--dark);line-height:1.65;">
-        Con todo el cari&ntilde;o, hemos pensado esta velada de gala como una celebraci&oacute;n para disfrutarse entre adultos.
+        Con todo el cari&ntilde;o, hemos pensado esta celebraci&oacute;n como una noche para disfrutarse entre adultos.
         Sabemos que amas a tus peque&ntilde;os, y por ello confiamos en tu comprensi&oacute;n para que esta noche puedas relajarte y celebrar sin preocupaciones. &iexcl;Gracias de coraz&oacute;n!
       </p>
     </div>
@@ -2155,7 +2158,7 @@ document.addEventListener('click',function(e){var b=e.target.closest&&e.target.c
   <button class="al-menu-x" id="alMenuX" type="button" aria-label="Cerrar men&uacute;">&times;</button>
   <div class="al-menu-rule"></div>
   <ul>
-    <li><a href="#sintro">Cr&oacute;nica</a></li>
+    <li><a href="#sintro">Bienvenida</a></li>
     <li><a href="#sportrait">La Festejada</a></li>
     <li><a href="#scd">Cuenta Regresiva</a></li>
     <li><a href="#subic">Ubicaciones</a></li>
