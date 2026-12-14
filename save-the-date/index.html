@@ -20,6 +20,7 @@ body{min-height:100svh;background:#fffdfb;color:#4a3236;font:600 18px/1.5 'Cormo
 body::before{content:"";position:fixed;inset:0;background:url(/hero-flores.jpg?v=2) center/cover no-repeat;z-index:-1}
 @media(min-width:700px){body::before{background-size:100% auto;background-position:center top;opacity:.35}}
 main{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:calc(34px + env(safe-area-inset-top)) 16px calc(34px + env(safe-area-inset-bottom))}
+header{padding:26px 44px 18px;background:radial-gradient(closest-side,rgba(255,253,251,.94) 35%,rgba(255,253,251,.72) 65%,rgba(255,253,251,0))}
 .eb{font-style:italic;font-size:19px;letter-spacing:.06em;color:#7a5b1f}
 h1{font-weight:600;font-size:clamp(54px,16vw,84px);line-height:1;letter-spacing:.02em;color:#7e3f4a;margin-top:4px}
 .sub{font-size:22px;color:#7e3f4a;margin-top:8px}
@@ -40,7 +41,7 @@ video{width:100%;height:100%;display:block;object-fit:contain}
 <main>
   <header><p class="eb">Save the Date</p><h1>Alejandra</h1><p class="sub">Mis XV Años</p></header>
   <div class="vid">
-    <video id="v" src="/save-the-date/video.mp4" poster="/save-the-date/poster.jpg" playsinline preload="metadata"></video>
+    <video id="v" src="/save-the-date/video-720.mp4" poster="/save-the-date/poster.jpg" playsinline preload="auto"></video>
     <button class="play" id="p" type="button" aria-label="Reproducir el video"><span></span></button>
   </div>
   <p class="date">1 de junio de 2027</p>
