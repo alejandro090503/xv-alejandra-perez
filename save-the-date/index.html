@@ -86,7 +86,7 @@ v.onended=function(){v.controls=false;v.load();p.hidden=false;};
 <script>
 (function(){
   var L=document.getElementById('ld'),B=document.body,q=matchMedia('(prefers-reduced-motion: reduce)').matches,
-      t0=performance.now(),MIN=q?300:2600,MAX=5500,hechos=0,total=3,p=0,fin=false,ant=t0;
+      t0=performance.now(),MIN=q?300:1700,MAX=4000,hechos=0,total=3,p=0,fin=false,ant=t0;
   function ok(){hechos++}
   function img(u){var i=new Image();i.onload=i.onerror=ok;i.src=u}
   img('/hero-flores.jpg?v=2');img('/save-the-date/poster.jpg');
@@ -100,11 +100,11 @@ v.onended=function(){v.controls=false;v.load();p.hidden=false;};
     if(!L)return;
     var dt=Math.min(.05,(t-ant)/1000);ant=t;var e=t-t0;
     var meta=e>MAX?1:Math.min(hechos/total,e/MIN);
-    p+=(meta-p)*Math.min(1,dt*7);if(meta===1&&p>.992)p=1;
+    p+=(meta-p)*Math.min(1,dt*8);if(meta===1&&p>.985)p=1;
     L.style.setProperty('--p',(p*100).toFixed(2)+'%');L.style.setProperty('--k',p.toFixed(4));
     g.clearRect(0,0,W,H);
     P.forEach(function(o){o.y-=o.v*dt;if(o.y<-.02){o.y=1.02;o.x=Math.random()}var a=.5+.5*Math.sin(t/1000*o.s+o.f);g.globalAlpha=a*a*.85;g.fillStyle=o.o;g.beginPath();g.arc((o.x+Math.sin(t/2600+o.f)*.012)*W,o.y*H,o.r,0,6.3);g.fill()});
-    if(p===1&&!fin){fin=true;setTimeout(function(){B.classList.add('listo');setTimeout(function(){L.remove();L=null},1100)},q?0:420)}
+    if(p===1&&!fin){fin=true;setTimeout(function(){B.classList.add('listo');setTimeout(function(){L.remove();L=null},1100)},q?0:300)}
     if(L)requestAnimationFrame(paso);
   }
   requestAnimationFrame(paso);
